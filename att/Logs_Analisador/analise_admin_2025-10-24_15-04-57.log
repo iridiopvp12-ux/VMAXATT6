@@ -1,0 +1,17 @@
+2025-10-24 15:04:57,676 - INFO - Usuário 'admin' iniciou a sessão no programa.
+2025-10-24 15:05:15,688 - INFO - SpedFilterLogic (Date Filter) inicializado.
+2025-10-24 15:05:49,575 - INFO - Iniciando filtro por data. Período: 2025-09-23 a 2025-09-30
+2025-10-24 15:05:49,575 - INFO - Entrada: C:/Users/sandro.filho/Downloads/SpedEFD-36398527000163-081442416-Remessa de arquivo original-set.2025.txt, Saída: C:/Users/sandro.filho/Desktop/SPED_FILTRADO_20250923_a_20250930.txt
+2025-10-24 15:05:49,576 - INFO - Contando linhas para barra de progresso...
+2025-10-24 15:05:49,599 - INFO - Total de linhas: 28095
+2025-10-24 15:05:49,600 - INFO - Entrando no Bloco 0
+2025-10-24 15:05:49,607 - INFO - Entrando no Bloco C
+2025-10-24 15:05:49,612 - INFO - Processadas 10000 linhas...
+2025-10-24 15:05:49,627 - INFO - Processadas 20000 linhas...
+2025-10-24 15:05:49,641 - INFO - Entrando no Bloco D
+2025-10-24 15:05:49,644 - INFO - Entrando no Bloco E
+2025-10-24 15:05:49,644 - INFO - Entrando no Bloco G
+2025-10-24 15:05:49,644 - INFO - Entrando no Bloco H
+2025-10-24 15:05:49,646 - INFO - Entrando no Bloco 1
+2025-10-24 15:05:49,646 - INFO - Entrando no Bloco 9
+2025-10-24 15:05:49,650 - INFO - Filtro por data concluído. 28095 linhas lidas, 11143 linhas escritas.

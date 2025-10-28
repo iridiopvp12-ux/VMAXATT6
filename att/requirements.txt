@@ -1,0 +1,8 @@
+FreeSimpleGUI
+pandas
+numpy
+openpyxl
+XlsxWriter
+bcrypt
+selenium
+webdriver-manager
